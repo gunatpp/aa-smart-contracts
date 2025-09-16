@@ -1,0 +1,16 @@
+# aa-smart-contracts
+账户抽象（Account Abstraction）智能合约库。
+
+## 功能
+- ERC-4337 EntryPoint 实现
+- 模块化支付验证
+- 支持社交恢复
+
+## 技术栈
+- Solidity / Hardhat
+- TypeScript SDK
+- bundler 模拟环境
+
+## 未来方向
+- 集成 zk 验证器
+- 移动钱包插件
